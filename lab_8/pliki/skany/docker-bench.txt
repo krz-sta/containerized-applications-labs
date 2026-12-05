@@ -1,0 +1,11 @@
+krzysztof@25940 09-best-practices-docker-compose % docker run --rm --net host --pid host --userns host --cap-add audit_control -v /var/lib:/var/lib:ro -v /var/run/docker.sock:/var/run/docker.sock:ro -v /etc:/etc:ro docker/docker-bench-security
+Unable to find image 'docker/docker-bench-security:latest' locally
+latest: Pulling from docker/docker-bench-security
+378ed37ea5ff: Pull complete 
+48fe0d48816d: Pull complete 
+164e5e0f48c5: Pull complete 
+cd784148e348: Pull complete 
+Digest: sha256:ddbdf4f86af4405da4a8a7b7cc62bb63bfeb75e85bf22d2ece70c204d7cfabb8
+Status: Downloaded newer image for docker/docker-bench-security:latest
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+Error connecting to docker daemon (does docker ps work?)

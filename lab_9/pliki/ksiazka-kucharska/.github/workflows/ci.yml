@@ -1,0 +1,64 @@
+name: CI - książka kucharska
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lab_9/pliki/ksiazka-kucharska/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    paths:
+      - "lab_9/pliki/ksiazka-kucharska/**"
+      - ".github/workflows/ci.yml"
+
+jobs:
+  test-api:
+    name: Testy jednostkowe API
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lab_9/pliki/ksiazka-kucharska/backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: lab_9/pliki/ksiazka-kucharska/backend/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  build-and-test:
+    name: Budowa obrazu i test stosu Compose
+    runs-on: ubuntu-latest
+    needs: test-api
+    defaults:
+      run:
+        working-directory: lab_9/pliki/ksiazka-kucharska
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hadolint (Dockerfile)
+        uses: hadolint/hadolint-action@v3.1.0
+        with:
+          dockerfile: lab_9/pliki/ksiazka-kucharska/backend/Dockerfile
+
+      - name: Przygotowanie .env z przykładu
+        run: cp .env.example .env
+
+      - name: Walidacja docker-compose.yaml
+        run: docker compose config --quiet
+
+      - name: Budowa i uruchomienie stosu
+        run: docker compose up -d --build --wait --wait-timeout 120
+
+      - name: Test dymny
+        run: ./tests/smoke-test.sh http://localhost:8089
+
+      - name: Logi usług (przy błędzie)
+        if: failure()
+        run: docker compose logs
+
+      - name: Sprzątanie
+        if: always()
+        run: docker compose down -v

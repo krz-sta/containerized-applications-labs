@@ -1,0 +1,26 @@
+krzysztof@25940 docker-lab08 % docker scout quickview python:3.11
+    ✓ SBOM of image already cached, 627 packages indexed
+    ✓ Policy evaluation completed
+
+ Target     │  python:3.11                                                                                 │    2C    29H    29M   223L    16?  
+   digest   │  41ae1a7af1cc                                                                                │                                    
+ Base image │  oisupport/staging-arm64v8:7f1593f189ecb82f94f7abf324ce182ab21f0d4b340fb6962b0953d780a594be  │                                    
+
+Policy status  FAILED  (2/7 policies met)
+Health score  D  (39%)
+
+ Status │                     Policy                     │           Results           
+────────┼────────────────────────────────────────────────┼─────────────────────────────
+ !      │ Image runs as the root user                    │                             
+ !      │ Copyleft licensed packages found               │    1403 packages            
+ !      │ Fixable critical or high vulnerabilities found │    0C     4H     0M     0L  
+ ✓      │ No high-profile vulnerabilities                │    0C     0H     0M     0L  
+ !      │ Outdated base images found                     │                             
+ ✓      │ No unapproved base images                      │    0 deviations             
+ !      │ Required supply chain attestations missing     │    1 deviation              
+
+What's next:
+    View policy violations → docker scout policy python:3.11
+    View vulnerabilities → docker scout cves python:3.11
+    Compare with the latest in the registry → docker scout compare --to-latest python:3.11
+

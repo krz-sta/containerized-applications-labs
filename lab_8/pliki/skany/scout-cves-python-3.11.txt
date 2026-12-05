@@ -1,0 +1,2220 @@
+krzysztof@25940 docker-lab08 % docker scout cves python:3.11
+    ✓ SBOM obtained from attestation, 627 packages found
+    ✓ Provenance obtained from attestation
+    ✗ Detected 53 vulnerable packages with a total of 299 vulnerabilities
+
+
+## Overview
+
+                   │                                        Analyzed Image                                        
+───────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────
+ Target            │  python:3.11                                                                                 
+   digest          │  41ae1a7af1cc                                                                                
+   platform        │ linux/arm64/v8                                                                               
+   provenance      │ https://github.com/docker-library/python.git                                                 
+                   │  83054588043b3a7ac1ce8324c9242164b632beb9                                                    
+   vulnerabilities │    2C    29H    29M   223L    16?                                                            
+   size            │ 400 MB                                                                                       
+   packages        │ 627                                                                                          
+                   │                                                                                              
+ Base image        │  oisupport/staging-arm64v8:7f1593f189ecb82f94f7abf324ce182ab21f0d4b340fb6962b0953d780a594be  
+                   │  a6833cdbe5ab                                                                                
+
+
+## Packages and Vulnerabilities
+
+   2C     7H     5M     0L  mariadb 1:11.8.6-0+deb13u1
+pkg:deb/debian/mariadb@1%3A11.8.6-0%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ CRITICAL CVE-2026-92262
+      https://scout.docker.com/v/CVE-2026-92262
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ CRITICAL CVE-2026-85746
+      https://scout.docker.com/v/CVE-2026-85746
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-97380
+      https://scout.docker.com/v/CVE-2026-97380
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-107815
+      https://scout.docker.com/v/CVE-2026-107815
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-107818
+      https://scout.docker.com/v/CVE-2026-107818
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-107821
+      https://scout.docker.com/v/CVE-2026-107821
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-102523
+      https://scout.docker.com/v/CVE-2026-102523
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-86047
+      https://scout.docker.com/v/CVE-2026-86047
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-107823
+      https://scout.docker.com/v/CVE-2026-107823
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-107822
+      https://scout.docker.com/v/CVE-2026-107822
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-107816
+      https://scout.docker.com/v/CVE-2026-107816
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-85985
+      https://scout.docker.com/v/CVE-2026-85985
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-107817
+      https://scout.docker.com/v/CVE-2026-107817
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-85745
+      https://scout.docker.com/v/CVE-2026-85745
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C    13H     6M     0L     1?  openexr 3.1.13-2
+pkg:deb/debian/openexr@3.1.13-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ HIGH CVE-2026-42216
+      https://scout.docker.com/v/CVE-2026-42216
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-41142
+      https://scout.docker.com/v/CVE-2026-41142
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-34543
+      https://scout.docker.com/v/CVE-2026-34543
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-34588
+      https://scout.docker.com/v/CVE-2026-34588
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-40250
+      https://scout.docker.com/v/CVE-2026-40250
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-40244
+      https://scout.docker.com/v/CVE-2026-40244
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-34589
+      https://scout.docker.com/v/CVE-2026-34589
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-34544
+      https://scout.docker.com/v/CVE-2026-34544
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-27622
+      https://scout.docker.com/v/CVE-2026-27622
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-68515
+      https://scout.docker.com/v/CVE-2026-68515
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-59982
+      https://scout.docker.com/v/CVE-2026-59982
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-59184
+      https://scout.docker.com/v/CVE-2026-59184
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-34379
+      https://scout.docker.com/v/CVE-2026-34379
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-42217
+      https://scout.docker.com/v/CVE-2026-42217
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-55373
+      https://scout.docker.com/v/CVE-2026-55373
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-55059
+      https://scout.docker.com/v/CVE-2026-55059
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-34380
+      https://scout.docker.com/v/CVE-2026-34380
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-59984
+      https://scout.docker.com/v/CVE-2026-59984
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-59183
+      https://scout.docker.com/v/CVE-2026-59183
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-54920
+      https://scout.docker.com/v/CVE-2026-54920
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     2H     5M     5L  libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3
+pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ HIGH CVE-2026-74860
+      https://scout.docker.com/v/CVE-2026-74860
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-86140
+      https://scout.docker.com/v/CVE-2026-86140
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-86143
+      https://scout.docker.com/v/CVE-2026-86143
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-86142
+      https://scout.docker.com/v/CVE-2026-86142
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-86138
+      https://scout.docker.com/v/CVE-2026-86138
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-86144
+      https://scout.docker.com/v/CVE-2026-86144
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-76781
+      https://scout.docker.com/v/CVE-2026-76781
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-86141
+      https://scout.docker.com/v/CVE-2026-86141
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-86139
+      https://scout.docker.com/v/CVE-2026-86139
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-86137
+      https://scout.docker.com/v/CVE-2026-86137
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-11979
+      https://scout.docker.com/v/CVE-2026-11979
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-12863
+      https://scout.docker.com/v/CVE-2025-12863
+      Affected range : >=2.12.7+dfsg+really2.9.14-2.1+deb13u2 
+      Fixed version  : not fixed                              
+    
+
+   0C     2H     1M     0L  expat 2.9.0-1~deb13u1
+pkg:deb/debian/expat@2.9.0-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ HIGH CVE-2026-118370
+      https://scout.docker.com/v/CVE-2026-118370
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-117610
+      https://scout.docker.com/v/CVE-2026-117610
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-124317
+      https://scout.docker.com/v/CVE-2026-124317
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     2H     0M     1L  zlib 1:1.3.dfsg+really1.3.1-1
+pkg:deb/debian/zlib@1%3A1.3.dfsg%2Breally1.3.1-1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ HIGH CVE-2026-85091
+      https://scout.docker.com/v/CVE-2026-85091
+      Affected range : <1:1.3.dfsg+really1.3.1-1+deb13u1 
+      Fixed version  : 1:1.3.dfsg+really1.3.1-1+deb13u1  
+    
+    ✗ HIGH CVE-2026-76844
+      https://scout.docker.com/v/CVE-2026-76844
+      Affected range : <1:1.3.dfsg+really1.3.1-1+deb13u1 
+      Fixed version  : 1:1.3.dfsg+really1.3.1-1+deb13u1  
+    
+    ✗ LOW CVE-2026-27171
+      https://scout.docker.com/v/CVE-2026-27171
+      Affected range : <1:1.3.dfsg+really1.3.1-1+deb13u1 
+      Fixed version  : 1:1.3.dfsg+really1.3.1-1+deb13u1  
+    
+
+   0C     1H     1M    11L    13?  imagemagick 8:7.1.1.43+dfsg1-1+deb13u14
+pkg:deb/debian/imagemagick@8%3A7.1.1.43%2Bdfsg1-1%2Bdeb13u14?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ HIGH CVE-2026-123273
+      https://scout.docker.com/v/CVE-2026-123273
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-119123
+      https://scout.docker.com/v/CVE-2026-119123
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-66011
+      https://scout.docker.com/v/CVE-2026-66011
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-119124
+      https://scout.docker.com/v/CVE-2026-119124
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-55160
+      https://scout.docker.com/v/CVE-2025-55160
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-34152
+      https://scout.docker.com/v/CVE-2023-34152
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-15607
+      https://scout.docker.com/v/CVE-2018-15607
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-7275
+      https://scout.docker.com/v/CVE-2017-7275
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-11755
+      https://scout.docker.com/v/CVE-2017-11755
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-11754
+      https://scout.docker.com/v/CVE-2017-11754
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-8678
+      https://scout.docker.com/v/CVE-2016-8678
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2008-3134
+      https://scout.docker.com/v/CVE-2008-3134
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2005-0406
+      https://scout.docker.com/v/CVE-2005-0406
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105827
+      https://scout.docker.com/v/CVE-2026-105827
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105826
+      https://scout.docker.com/v/CVE-2026-105826
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105825
+      https://scout.docker.com/v/CVE-2026-105825
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105824
+      https://scout.docker.com/v/CVE-2026-105824
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105823
+      https://scout.docker.com/v/CVE-2026-105823
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105405
+      https://scout.docker.com/v/CVE-2026-105405
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105404
+      https://scout.docker.com/v/CVE-2026-105404
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105403
+      https://scout.docker.com/v/CVE-2026-105403
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105402
+      https://scout.docker.com/v/CVE-2026-105402
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105401
+      https://scout.docker.com/v/CVE-2026-105401
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105400
+      https://scout.docker.com/v/CVE-2026-105400
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105399
+      https://scout.docker.com/v/CVE-2026-105399
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-105398
+      https://scout.docker.com/v/CVE-2026-105398
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     1H     0M     0L  jaraco-context 5.3.0
+pkg:pypi/jaraco-context@5.3.0
+
+3.11/trixie/Dockerfile (35:105)
+RUN set -eux; \
+	\
+	wget -O python.tar.xz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz"; \
+	echo "$PYTHON_SHA256 *python.tar.xz" | sha256sum -c -; \
+	wget -O python.tar.xz.asc "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc"; \
+	GNUPGHOME="$(mktemp -d)"; export GNUPGHOME; \
+	gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys "$GPG_KEY"; \
+	gpg --batch --verify python.tar.xz.asc python.tar.xz; \
+	gpgconf --kill all; \
+	rm -rf "$GNUPGHOME" python.tar.xz.asc; \
+	mkdir -p /usr/src/python; \
+	tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz; \
+	rm python.tar.xz; \
+	\
+	cd /usr/src/python; \
+	gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"; \
+	./configure \
+		--build="$gnuArch" \
+		--enable-loadable-sqlite-extensions \
+		--enable-optimizations \
+		--enable-option-checking=fatal \
+		--enable-shared \
+		$(test "${gnuArch%%-*}" != 'riscv64' && echo '--with-lto') \
+		--with-ensurepip \
+	; \
+	nproc="$(nproc)"; \
+	EXTRA_CFLAGS="$(dpkg-buildflags --get CFLAGS)"; \
+	LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-}" \
+	; \
+# https://github.com/docker-library/python/issues/784
+# prevent accidental usage of a system installed libpython of the same version
+	rm python; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\$\$ORIGIN/../lib'" \
+		python \
+	; \
+	make install; \
+	\
+# enable GDB to load debugging data: https://github.com/docker-library/python/pull/701
+	bin="$(readlink -ve /usr/local/bin/python3)"; \
+	dir="$(dirname "$bin")"; \
+	mkdir -p "/usr/share/gdb/auto-load/$dir"; \
+	cp -vL Tools/gdb/libpython.py "/usr/share/gdb/auto-load/$bin-gdb.py"; \
+	\
+	cd /; \
+	rm -rf /usr/src/python; \
+	\
+	find /usr/local -depth \
+		\( \
+			\( -type d -a \( -name test -o -name tests -o -name idle_test \) \) \
+			-o \( -type f -a \( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \) \) \
+		\) -exec rm -rf '{}' + \
+	; \
+	\
+	ldconfig; \
+	\
+	export PYTHONDONTWRITEBYTECODE=1; \
+	python3 --version; \
+	\
+	pip3 install \
+		--disable-pip-version-check \
+		--no-cache-dir \
+		--no-compile \
+		'setuptools==79.0.1' \
+		'wheel==0.46.3' \
+	; \
+	pip3 --version
+
+    ✗ HIGH CVE-2026-23949
+      https://scout.docker.com/v/CVE-2026-23949
+      Affected range : >=5.2.0                                      
+                     : <6.1.0                                       
+      Fixed version  : 6.1.0                                        
+      CVSS Score     : 8.6                                          
+      CVSS Vector    : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N 
+    
+
+   0C     1H     0M     0L  wheel 0.45.1
+pkg:pypi/wheel@0.45.1
+
+3.11/trixie/Dockerfile (35:105)
+RUN set -eux; \
+	\
+	wget -O python.tar.xz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz"; \
+	echo "$PYTHON_SHA256 *python.tar.xz" | sha256sum -c -; \
+	wget -O python.tar.xz.asc "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc"; \
+	GNUPGHOME="$(mktemp -d)"; export GNUPGHOME; \
+	gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys "$GPG_KEY"; \
+	gpg --batch --verify python.tar.xz.asc python.tar.xz; \
+	gpgconf --kill all; \
+	rm -rf "$GNUPGHOME" python.tar.xz.asc; \
+	mkdir -p /usr/src/python; \
+	tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz; \
+	rm python.tar.xz; \
+	\
+	cd /usr/src/python; \
+	gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"; \
+	./configure \
+		--build="$gnuArch" \
+		--enable-loadable-sqlite-extensions \
+		--enable-optimizations \
+		--enable-option-checking=fatal \
+		--enable-shared \
+		$(test "${gnuArch%%-*}" != 'riscv64' && echo '--with-lto') \
+		--with-ensurepip \
+	; \
+	nproc="$(nproc)"; \
+	EXTRA_CFLAGS="$(dpkg-buildflags --get CFLAGS)"; \
+	LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-}" \
+	; \
+# https://github.com/docker-library/python/issues/784
+# prevent accidental usage of a system installed libpython of the same version
+	rm python; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\$\$ORIGIN/../lib'" \
+		python \
+	; \
+	make install; \
+	\
+# enable GDB to load debugging data: https://github.com/docker-library/python/pull/701
+	bin="$(readlink -ve /usr/local/bin/python3)"; \
+	dir="$(dirname "$bin")"; \
+	mkdir -p "/usr/share/gdb/auto-load/$dir"; \
+	cp -vL Tools/gdb/libpython.py "/usr/share/gdb/auto-load/$bin-gdb.py"; \
+	\
+	cd /; \
+	rm -rf /usr/src/python; \
+	\
+	find /usr/local -depth \
+		\( \
+			\( -type d -a \( -name test -o -name tests -o -name idle_test \) \) \
+			-o \( -type f -a \( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \) \) \
+		\) -exec rm -rf '{}' + \
+	; \
+	\
+	ldconfig; \
+	\
+	export PYTHONDONTWRITEBYTECODE=1; \
+	python3 --version; \
+	\
+	pip3 install \
+		--disable-pip-version-check \
+		--no-cache-dir \
+		--no-compile \
+		'setuptools==79.0.1' \
+		'wheel==0.46.3' \
+	; \
+	pip3 --version
+
+    ✗ HIGH CVE-2026-24049 [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      https://scout.docker.com/v/CVE-2026-24049
+      Affected range : >=0.40.0                                     
+                     : <=0.46.1                                     
+      Fixed version  : 0.46.2                                       
+      CVSS Score     : 7.1                                          
+      CVSS Vector    : CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H 
+    
+
+   0C     0H     5M     1L  pip 24.0
+pkg:pypi/pip@24.0
+
+3.11/trixie/Dockerfile (35:105)
+RUN set -eux; \
+	\
+	wget -O python.tar.xz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz"; \
+	echo "$PYTHON_SHA256 *python.tar.xz" | sha256sum -c -; \
+	wget -O python.tar.xz.asc "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc"; \
+	GNUPGHOME="$(mktemp -d)"; export GNUPGHOME; \
+	gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys "$GPG_KEY"; \
+	gpg --batch --verify python.tar.xz.asc python.tar.xz; \
+	gpgconf --kill all; \
+	rm -rf "$GNUPGHOME" python.tar.xz.asc; \
+	mkdir -p /usr/src/python; \
+	tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz; \
+	rm python.tar.xz; \
+	\
+	cd /usr/src/python; \
+	gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"; \
+	./configure \
+		--build="$gnuArch" \
+		--enable-loadable-sqlite-extensions \
+		--enable-optimizations \
+		--enable-option-checking=fatal \
+		--enable-shared \
+		$(test "${gnuArch%%-*}" != 'riscv64' && echo '--with-lto') \
+		--with-ensurepip \
+	; \
+	nproc="$(nproc)"; \
+	EXTRA_CFLAGS="$(dpkg-buildflags --get CFLAGS)"; \
+	LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-}" \
+	; \
+# https://github.com/docker-library/python/issues/784
+# prevent accidental usage of a system installed libpython of the same version
+	rm python; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\$\$ORIGIN/../lib'" \
+		python \
+	; \
+	make install; \
+	\
+# enable GDB to load debugging data: https://github.com/docker-library/python/pull/701
+	bin="$(readlink -ve /usr/local/bin/python3)"; \
+	dir="$(dirname "$bin")"; \
+	mkdir -p "/usr/share/gdb/auto-load/$dir"; \
+	cp -vL Tools/gdb/libpython.py "/usr/share/gdb/auto-load/$bin-gdb.py"; \
+	\
+	cd /; \
+	rm -rf /usr/src/python; \
+	\
+	find /usr/local -depth \
+		\( \
+			\( -type d -a \( -name test -o -name tests -o -name idle_test \) \) \
+			-o \( -type f -a \( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \) \) \
+		\) -exec rm -rf '{}' + \
+	; \
+	\
+	ldconfig; \
+	\
+	export PYTHONDONTWRITEBYTECODE=1; \
+	python3 --version; \
+	\
+	pip3 install \
+		--disable-pip-version-check \
+		--no-cache-dir \
+		--no-compile \
+		'setuptools==79.0.1' \
+		'wheel==0.46.3' \
+	; \
+	pip3 --version
+
+    ✗ MEDIUM CVE-2025-8869 [Improper Link Resolution Before File Access ('Link Following')]
+      https://scout.docker.com/v/CVE-2025-8869
+      Affected range : <=25.2                                                          
+      Fixed version  : 25.3                                                            
+      CVSS Score     : 5.9                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-13346 [Absolute Path Traversal]
+      https://scout.docker.com/v/CVE-2026-13346
+      Affected range : <26.2.0                                                         
+      Fixed version  : 26.2.0                                                          
+      CVSS Score     : 5.6                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-6357 [Inclusion of Functionality from Untrusted Control Sphere]
+      https://scout.docker.com/v/CVE-2026-6357
+      Affected range : <26.1                                                           
+      Fixed version  : 26.1                                                            
+      CVSS Score     : 5.3                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-3219 [Unrestricted Upload of File with Dangerous Type]
+      https://scout.docker.com/v/CVE-2026-3219
+      Affected range : <=26.0.1                                                        
+      Fixed version  : 26.1                                                            
+      CVSS Score     : 4.6                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-8643 [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      https://scout.docker.com/v/CVE-2026-8643
+      Affected range : <26.1.2                                                         
+      Fixed version  : 26.1.2                                                          
+      CVSS Score     : 4.1                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ LOW CVE-2026-1703 [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      https://scout.docker.com/v/CVE-2026-1703
+      Affected range : <26.0                                                           
+      Fixed version  : 26.0                                                            
+      CVSS Score     : 2.0                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N 
+    
+
+   0C     0H     2M     2L  libwmf 0.2.13-1.1
+pkg:deb/debian/libwmf@0.2.13-1.1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ MEDIUM CVE-2009-3546
+      https://scout.docker.com/v/CVE-2009-3546
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2007-3996
+      https://scout.docker.com/v/CVE-2007-3996
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2007-3477
+      https://scout.docker.com/v/CVE-2007-3477
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2007-3476
+      https://scout.docker.com/v/CVE-2007-3476
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     1M     9L  openjpeg2 2.5.3-2.1~deb13u2
+pkg:deb/debian/openjpeg2@2.5.3-2.1~deb13u2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ MEDIUM CVE-2026-107080
+      https://scout.docker.com/v/CVE-2026-107080
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-16376
+      https://scout.docker.com/v/CVE-2018-16376
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9581
+      https://scout.docker.com/v/CVE-2016-9581
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9580
+      https://scout.docker.com/v/CVE-2016-9580
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9117
+      https://scout.docker.com/v/CVE-2016-9117
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9116
+      https://scout.docker.com/v/CVE-2016-9116
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9115
+      https://scout.docker.com/v/CVE-2016-9115
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9114
+      https://scout.docker.com/v/CVE-2016-9114
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9113
+      https://scout.docker.com/v/CVE-2016-9113
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-10505
+      https://scout.docker.com/v/CVE-2016-10505
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     1M     3L  python3.13 3.13.5-2+deb13u5
+pkg:deb/debian/python3.13@3.13.5-2%2Bdeb13u5?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ MEDIUM CVE-2026-116566
+      https://scout.docker.com/v/CVE-2026-116566
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-3479
+      https://scout.docker.com/v/CVE-2026-3479
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-12003
+      https://scout.docker.com/v/CVE-2026-12003
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-115557
+      https://scout.docker.com/v/CVE-2026-115557
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     1M     1L  tar 1.35+dfsg-3.1
+pkg:deb/debian/tar@1.35%2Bdfsg-3.1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ MEDIUM CVE-2025-45582
+      https://scout.docker.com/v/CVE-2025-45582
+      Affected range : >=1.35+dfsg-3.1 
+      Fixed version  : not fixed       
+    
+    ✗ LOW CVE-2005-2541
+      https://scout.docker.com/v/CVE-2005-2541
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     1M     1L  setuptools 79.0.1
+pkg:pypi/setuptools@79.0.1
+
+3.11/trixie/Dockerfile (35:105)
+RUN set -eux; \
+	\
+	wget -O python.tar.xz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz"; \
+	echo "$PYTHON_SHA256 *python.tar.xz" | sha256sum -c -; \
+	wget -O python.tar.xz.asc "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc"; \
+	GNUPGHOME="$(mktemp -d)"; export GNUPGHOME; \
+	gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys "$GPG_KEY"; \
+	gpg --batch --verify python.tar.xz.asc python.tar.xz; \
+	gpgconf --kill all; \
+	rm -rf "$GNUPGHOME" python.tar.xz.asc; \
+	mkdir -p /usr/src/python; \
+	tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz; \
+	rm python.tar.xz; \
+	\
+	cd /usr/src/python; \
+	gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"; \
+	./configure \
+		--build="$gnuArch" \
+		--enable-loadable-sqlite-extensions \
+		--enable-optimizations \
+		--enable-option-checking=fatal \
+		--enable-shared \
+		$(test "${gnuArch%%-*}" != 'riscv64' && echo '--with-lto') \
+		--with-ensurepip \
+	; \
+	nproc="$(nproc)"; \
+	EXTRA_CFLAGS="$(dpkg-buildflags --get CFLAGS)"; \
+	LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-}" \
+	; \
+# https://github.com/docker-library/python/issues/784
+# prevent accidental usage of a system installed libpython of the same version
+	rm python; \
+	make -j "$nproc" \
+		"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}" \
+		"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\$\$ORIGIN/../lib'" \
+		python \
+	; \
+	make install; \
+	\
+# enable GDB to load debugging data: https://github.com/docker-library/python/pull/701
+	bin="$(readlink -ve /usr/local/bin/python3)"; \
+	dir="$(dirname "$bin")"; \
+	mkdir -p "/usr/share/gdb/auto-load/$dir"; \
+	cp -vL Tools/gdb/libpython.py "/usr/share/gdb/auto-load/$bin-gdb.py"; \
+	\
+	cd /; \
+	rm -rf /usr/src/python; \
+	\
+	find /usr/local -depth \
+		\( \
+			\( -type d -a \( -name test -o -name tests -o -name idle_test \) \) \
+			-o \( -type f -a \( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \) \) \
+		\) -exec rm -rf '{}' + \
+	; \
+	\
+	ldconfig; \
+	\
+	export PYTHONDONTWRITEBYTECODE=1; \
+	python3 --version; \
+	\
+	pip3 install \
+		--disable-pip-version-check \
+		--no-cache-dir \
+		--no-compile \
+		'setuptools==79.0.1' \
+		'wheel==0.46.3' \
+	; \
+	pip3 --version
+
+    ✗ MEDIUM CVE-2026-59890 [Improper Handling of Unicode Encoding]
+      https://scout.docker.com/v/CVE-2026-59890
+      Affected range : <83.0.0                                      
+      Fixed version  : 83.0.0                                       
+      CVSS Score     : 6.1                                          
+      CVSS Vector    : CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N 
+    
+    ✗ LOW GHSA-xmj3-9gf7-h52w [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      https://scout.docker.com/v/GHSA-xmj3-9gf7-h52w
+      Affected range : >=38.2.2                                                        
+                     : <84.1.0                                                         
+      Fixed version  : 84.1.0                                                          
+      CVSS Score     : 1.0                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:A/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N 
+    
+
+   0C     0H     0M    70L  binutils 2.44-3
+pkg:deb/debian/binutils@2.44-3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-91782
+      https://scout.docker.com/v/CVE-2026-91782
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-91781
+      https://scout.docker.com/v/CVE-2026-91781
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-91780
+      https://scout.docker.com/v/CVE-2026-91780
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-91779
+      https://scout.docker.com/v/CVE-2026-91779
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90831
+      https://scout.docker.com/v/CVE-2026-90831
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90830
+      https://scout.docker.com/v/CVE-2026-90830
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90829
+      https://scout.docker.com/v/CVE-2026-90829
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90828
+      https://scout.docker.com/v/CVE-2026-90828
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90804
+      https://scout.docker.com/v/CVE-2026-90804
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90803
+      https://scout.docker.com/v/CVE-2026-90803
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90802
+      https://scout.docker.com/v/CVE-2026-90802
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-90801
+      https://scout.docker.com/v/CVE-2026-90801
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-6846
+      https://scout.docker.com/v/CVE-2026-6846
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-6845
+      https://scout.docker.com/v/CVE-2026-6845
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-6844
+      https://scout.docker.com/v/CVE-2026-6844
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-4647
+      https://scout.docker.com/v/CVE-2026-4647
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-3442
+      https://scout.docker.com/v/CVE-2026-3442
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-3441
+      https://scout.docker.com/v/CVE-2026-3441
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-19582
+      https://scout.docker.com/v/CVE-2026-19582
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-19548
+      https://scout.docker.com/v/CVE-2026-19548
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-18220
+      https://scout.docker.com/v/CVE-2026-18220
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-15003
+      https://scout.docker.com/v/CVE-2026-15003
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-8225
+      https://scout.docker.com/v/CVE-2025-8225
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-7546
+      https://scout.docker.com/v/CVE-2025-7546
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-7545
+      https://scout.docker.com/v/CVE-2025-7545
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69652
+      https://scout.docker.com/v/CVE-2025-69652
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69651
+      https://scout.docker.com/v/CVE-2025-69651
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69650
+      https://scout.docker.com/v/CVE-2025-69650
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69649
+      https://scout.docker.com/v/CVE-2025-69649
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69648
+      https://scout.docker.com/v/CVE-2025-69648
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69647
+      https://scout.docker.com/v/CVE-2025-69647
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69646
+      https://scout.docker.com/v/CVE-2025-69646
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69645
+      https://scout.docker.com/v/CVE-2025-69645
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-69644
+      https://scout.docker.com/v/CVE-2025-69644
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66866
+      https://scout.docker.com/v/CVE-2025-66866
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66865
+      https://scout.docker.com/v/CVE-2025-66865
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66864
+      https://scout.docker.com/v/CVE-2025-66864
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66863
+      https://scout.docker.com/v/CVE-2025-66863
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66862
+      https://scout.docker.com/v/CVE-2025-66862
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-66861
+      https://scout.docker.com/v/CVE-2025-66861
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-5245
+      https://scout.docker.com/v/CVE-2025-5245
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-5244
+      https://scout.docker.com/v/CVE-2025-5244
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-3198
+      https://scout.docker.com/v/CVE-2025-3198
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11840
+      https://scout.docker.com/v/CVE-2025-11840
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11839
+      https://scout.docker.com/v/CVE-2025-11839
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1182
+      https://scout.docker.com/v/CVE-2025-1182
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1181
+      https://scout.docker.com/v/CVE-2025-1181
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1180
+      https://scout.docker.com/v/CVE-2025-1180
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1178
+      https://scout.docker.com/v/CVE-2025-1178
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1176
+      https://scout.docker.com/v/CVE-2025-1176
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1153
+      https://scout.docker.com/v/CVE-2025-1153
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1152
+      https://scout.docker.com/v/CVE-2025-1152
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1151
+      https://scout.docker.com/v/CVE-2025-1151
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1150
+      https://scout.docker.com/v/CVE-2025-1150
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11495
+      https://scout.docker.com/v/CVE-2025-11495
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11494
+      https://scout.docker.com/v/CVE-2025-11494
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1149
+      https://scout.docker.com/v/CVE-2025-1149
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1148
+      https://scout.docker.com/v/CVE-2025-1148
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1147
+      https://scout.docker.com/v/CVE-2025-1147
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11414
+      https://scout.docker.com/v/CVE-2025-11414
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11413
+      https://scout.docker.com/v/CVE-2025-11413
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11412
+      https://scout.docker.com/v/CVE-2025-11412
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11083
+      https://scout.docker.com/v/CVE-2025-11083
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11082
+      https://scout.docker.com/v/CVE-2025-11082
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-11081
+      https://scout.docker.com/v/CVE-2025-11081
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2021-32256
+      https://scout.docker.com/v/CVE-2021-32256
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-9996
+      https://scout.docker.com/v/CVE-2018-9996
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-20712
+      https://scout.docker.com/v/CVE-2018-20712
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-20673
+      https://scout.docker.com/v/CVE-2018-20673
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-13716
+      https://scout.docker.com/v/CVE-2017-13716
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M    13L  tiff 4.7.0-3+deb13u3
+pkg:deb/debian/tiff@4.7.0-3%2Bdeb13u3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-52492
+      https://scout.docker.com/v/CVE-2026-52492
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-52491
+      https://scout.docker.com/v/CVE-2026-52491
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-8534
+      https://scout.docker.com/v/CVE-2025-8534
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-8177
+      https://scout.docker.com/v/CVE-2025-8177
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-8176
+      https://scout.docker.com/v/CVE-2025-8176
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-61145
+      https://scout.docker.com/v/CVE-2025-61145
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-61144
+      https://scout.docker.com/v/CVE-2025-61144
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-61143
+      https://scout.docker.com/v/CVE-2025-61143
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2024-6716
+      https://scout.docker.com/v/CVE-2024-6716
+      Affected range : >=4.5.1+git230720-5 
+      Fixed version  : not fixed           
+    
+    ✗ LOW CVE-2022-1210
+      https://scout.docker.com/v/CVE-2022-1210
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-10126
+      https://scout.docker.com/v/CVE-2018-10126
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-17973
+      https://scout.docker.com/v/CVE-2017-17973
+      Affected range : >=4.7.0-3 
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-16232
+      https://scout.docker.com/v/CVE-2017-16232
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M    11L  openssh 1:10.0p1-7+deb13u4
+pkg:deb/debian/openssh@1%3A10.0p1-7%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-123158
+      https://scout.docker.com/v/CVE-2026-123158
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-106584
+      https://scout.docker.com/v/CVE-2026-106584
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-51767
+      https://scout.docker.com/v/CVE-2023-51767
+      Affected range : >=1:10.0p1-7 
+      Fixed version  : not fixed    
+    
+    ✗ LOW CVE-2020-15778
+      https://scout.docker.com/v/CVE-2020-15778
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2020-14145
+      https://scout.docker.com/v/CVE-2020-14145
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-6110
+      https://scout.docker.com/v/CVE-2019-6110
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-15919
+      https://scout.docker.com/v/CVE-2018-15919
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-20012
+      https://scout.docker.com/v/CVE-2016-20012
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2008-3234
+      https://scout.docker.com/v/CVE-2008-3234
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2007-2768
+      https://scout.docker.com/v/CVE-2007-2768
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2007-2243
+      https://scout.docker.com/v/CVE-2007-2243
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M    10L  bluez 5.82-1.1
+pkg:deb/debian/bluez@5.82-1.1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (22:29)
+RUN set -eux; \
+	apt-get update; \
+	apt-get install -y --no-install-recommends \
+		libbluetooth-dev \
+		tk-dev \
+		uuid-dev \
+	; \
+	apt-get dist-clean
+
+    ✗ LOW CVE-2016-9918
+      https://scout.docker.com/v/CVE-2016-9918
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9917
+      https://scout.docker.com/v/CVE-2016-9917
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9804
+      https://scout.docker.com/v/CVE-2016-9804
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9803
+      https://scout.docker.com/v/CVE-2016-9803
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9802
+      https://scout.docker.com/v/CVE-2016-9802
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9801
+      https://scout.docker.com/v/CVE-2016-9801
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9800
+      https://scout.docker.com/v/CVE-2016-9800
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9799
+      https://scout.docker.com/v/CVE-2016-9799
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9798
+      https://scout.docker.com/v/CVE-2016-9798
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2016-9797
+      https://scout.docker.com/v/CVE-2016-9797
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     7L  glibc 2.41-12+deb13u4
+pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2019-9192
+      https://scout.docker.com/v/CVE-2019-9192
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010025
+      https://scout.docker.com/v/CVE-2019-1010025
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010024
+      https://scout.docker.com/v/CVE-2019-1010024
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010023
+      https://scout.docker.com/v/CVE-2019-1010023
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010022
+      https://scout.docker.com/v/CVE-2019-1010022
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-20796
+      https://scout.docker.com/v/CVE-2018-20796
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2010-4756
+      https://scout.docker.com/v/CVE-2010-4756
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     7L  elfutils 0.192-4
+pkg:deb/debian/elfutils@0.192-4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2025-1377
+      https://scout.docker.com/v/CVE-2025-1377
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1376
+      https://scout.docker.com/v/CVE-2025-1376
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1372
+      https://scout.docker.com/v/CVE-2025-1372
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1371
+      https://scout.docker.com/v/CVE-2025-1371
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1365
+      https://scout.docker.com/v/CVE-2025-1365
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-1352
+      https://scout.docker.com/v/CVE-2025-1352
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2024-25260
+      https://scout.docker.com/v/CVE-2024-25260
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     7L  curl 8.14.1-2+deb13u7
+pkg:deb/debian/curl@8.14.1-2%2Bdeb13u7?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-9547
+      https://scout.docker.com/v/CVE-2026-9547
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-87866
+      https://scout.docker.com/v/CVE-2026-87866
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-82208
+      https://scout.docker.com/v/CVE-2026-82208
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-15224
+      https://scout.docker.com/v/CVE-2025-15224
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-15079
+      https://scout.docker.com/v/CVE-2025-15079
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-14017
+      https://scout.docker.com/v/CVE-2025-14017
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-10966
+      https://scout.docker.com/v/CVE-2025-10966
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     7L  gnutls28 3.8.9-3+deb13u4
+pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-95210
+      https://scout.docker.com/v/CVE-2026-95210
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-95209
+      https://scout.docker.com/v/CVE-2026-95209
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-95184
+      https://scout.docker.com/v/CVE-2026-95184
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-88648
+      https://scout.docker.com/v/CVE-2026-88648
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-88647
+      https://scout.docker.com/v/CVE-2026-88647
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-67693
+      https://scout.docker.com/v/CVE-2026-67693
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2011-3389
+      https://scout.docker.com/v/CVE-2011-3389
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     6L  patch 2.8-2
+pkg:deb/debian/patch@2.8-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-56289
+      https://scout.docker.com/v/CVE-2026-56289
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-56288
+      https://scout.docker.com/v/CVE-2026-56288
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2021-45261
+      https://scout.docker.com/v/CVE-2021-45261
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-6952
+      https://scout.docker.com/v/CVE-2018-6952
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-6951
+      https://scout.docker.com/v/CVE-2018-6951
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2010-4651
+      https://scout.docker.com/v/CVE-2010-4651
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     5L  openldap 2.6.10+dfsg-1
+pkg:deb/debian/openldap@2.6.10%2Bdfsg-1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-22185
+      https://scout.docker.com/v/CVE-2026-22185
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2020-15719
+      https://scout.docker.com/v/CVE-2020-15719
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-17740
+      https://scout.docker.com/v/CVE-2017-17740
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-14159
+      https://scout.docker.com/v/CVE-2017-14159
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2015-3276
+      https://scout.docker.com/v/CVE-2015-3276
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     4L  krb5 1.21.3-5+deb13u1
+pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-11850
+      https://scout.docker.com/v/CVE-2026-11850
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2024-26461
+      https://scout.docker.com/v/CVE-2024-26461
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2024-26458
+      https://scout.docker.com/v/CVE-2024-26458
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-5709
+      https://scout.docker.com/v/CVE-2018-5709
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     4L  systemd 257.13-1~deb13u1
+pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2023-31439
+      https://scout.docker.com/v/CVE-2023-31439
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-31438
+      https://scout.docker.com/v/CVE-2023-31438
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-31437
+      https://scout.docker.com/v/CVE-2023-31437
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2013-4392
+      https://scout.docker.com/v/CVE-2013-4392
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     4L  coreutils 9.7-3
+pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-56392
+      https://scout.docker.com/v/CVE-2026-56392
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-56391
+      https://scout.docker.com/v/CVE-2026-56391
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-5278
+      https://scout.docker.com/v/CVE-2025-5278
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-18018
+      https://scout.docker.com/v/CVE-2017-18018
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     3L  git 1:2.47.3-0+deb13u1
+pkg:deb/debian/git@1%3A2.47.3-0%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2024-52005
+      https://scout.docker.com/v/CVE-2024-52005
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2022-24975
+      https://scout.docker.com/v/CVE-2022-24975
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-1000021
+      https://scout.docker.com/v/CVE-2018-1000021
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  sqlite3 3.46.1-7+deb13u2
+pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2025-70873
+      https://scout.docker.com/v/CVE-2025-70873
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2021-45346
+      https://scout.docker.com/v/CVE-2021-45346
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  libraw 0.21.4-2+deb13u1
+pkg:deb/debian/libraw@0.21.4-2%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-88387
+      https://scout.docker.com/v/CVE-2026-88387
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2020-24890
+      https://scout.docker.com/v/CVE-2020-24890
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  dash 0.5.12-12
+pkg:deb/debian/dash@0.5.12-12?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-102474
+      https://scout.docker.com/v/CVE-2026-102474
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-102473
+      https://scout.docker.com/v/CVE-2026-102473
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  libpng1.6 1.6.48-1+deb13u6
+pkg:deb/debian/libpng1.6@1.6.48-1%2Bdeb13u6?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-3713
+      https://scout.docker.com/v/CVE-2026-3713
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2021-4214
+      https://scout.docker.com/v/CVE-2021-4214
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  m4 1.4.19-8
+pkg:deb/debian/m4@1.4.19-8?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2008-1688
+      https://scout.docker.com/v/CVE-2008-1688
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2008-1687
+      https://scout.docker.com/v/CVE-2008-1687
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  lcms2 2.16-2+deb13u2
+pkg:deb/debian/lcms2@2.16-2%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2025-29070
+      https://scout.docker.com/v/CVE-2025-29070
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-29069
+      https://scout.docker.com/v/CVE-2025-29069
+      Affected range : >=2.16-2  
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  libgcrypt20 1.11.0-7+deb13u1
+pkg:deb/debian/libgcrypt20@1.11.0-7%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2024-2236
+      https://scout.docker.com/v/CVE-2024-2236
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-6829
+      https://scout.docker.com/v/CVE-2018-6829
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  tcl8.6 8.6.16+dfsg-1
+pkg:deb/debian/tcl8.6@8.6.16%2Bdfsg-1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (22:29)
+RUN set -eux; \
+	apt-get update; \
+	apt-get install -y --no-install-recommends \
+		libbluetooth-dev \
+		tk-dev \
+		uuid-dev \
+	; \
+	apt-get dist-clean
+
+    ✗ LOW CVE-2021-35331
+      https://scout.docker.com/v/CVE-2021-35331
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  shadow 1:4.17.4-2
+pkg:deb/debian/shadow@1%3A4.17.4-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2007-5686
+      https://scout.docker.com/v/CVE-2007-5686
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  jbigkit 2.1-6.1
+pkg:deb/debian/jbigkit@2.1-6.1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2017-9937
+      https://scout.docker.com/v/CVE-2017-9937
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  jansson 2.14-2
+pkg:deb/debian/jansson@2.14-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2020-36325
+      https://scout.docker.com/v/CVE-2020-36325
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  gcc-14 14.2.0-19
+pkg:deb/debian/gcc-14@14.2.0-19?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-115456
+      https://scout.docker.com/v/CVE-2026-115456
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  libxslt 1.1.35-1.2+deb13u3
+pkg:deb/debian/libxslt@1.1.35-1.2%2Bdeb13u3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2015-9019
+      https://scout.docker.com/v/CVE-2015-9019
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  unzip 6.0-29+deb13u1
+pkg:deb/debian/unzip@6.0-29%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2021-4217
+      https://scout.docker.com/v/CVE-2021-4217
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  openssl 3.5.7-1~deb13u3
+pkg:deb/debian/openssl@3.5.7-1~deb13u3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2010-0928
+      https://scout.docker.com/v/CVE-2010-0928
+      Affected range : >=3.2.1-3 
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  glib2.0 2.84.4-3~deb13u5
+pkg:deb/debian/glib2.0@2.84.4-3~deb13u5?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2012-0039
+      https://scout.docker.com/v/CVE-2012-0039
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  diffutils 1:3.10-4
+pkg:deb/debian/diffutils@1%3A3.10-4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-53910
+      https://scout.docker.com/v/CVE-2026-53910
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  util-linux 2.41.5-0+deb13u1
+pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2022-0563
+      https://scout.docker.com/v/CVE-2022-0563
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  pixman 0.44.0-3
+pkg:deb/debian/pixman@0.44.0-3?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2023-37769
+      https://scout.docker.com/v/CVE-2023-37769
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  cairo 1.18.4-1
+pkg:deb/debian/cairo@1.18.4-1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2018-18064
+      https://scout.docker.com/v/CVE-2018-18064
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  wget 1.25.0-2
+pkg:deb/debian/wget@1.25.0-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2026-16599
+      https://scout.docker.com/v/CVE-2026-16599
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  apt 3.0.4
+pkg:deb/debian/apt@3.0.4?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2011-3374
+      https://scout.docker.com/v/CVE-2011-3374
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  perl 5.40.1-6+deb13u1
+pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2011-4116
+      https://scout.docker.com/v/CVE-2011-4116
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  gnupg2 2.4.7-21+deb13u1
+pkg:deb/debian/gnupg2@2.4.7-21%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ LOW CVE-2022-3219
+      https://scout.docker.com/v/CVE-2022-3219
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     0L     2?  libyaml 0.2.5-2
+pkg:deb/debian/libyaml@0.2.5-2?os_distro=trixie&os_name=debian&os_version=13
+
+3.11/trixie/Dockerfile (0:0)
+
+
+    ✗ UNSPECIFIED CVE-2024-35329
+      https://scout.docker.com/v/CVE-2024-35329
+      Affected range : >=0.2.5-1 
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2024-3205
+      https://scout.docker.com/v/CVE-2024-3205
+      Affected range : >=0.2.5-1 
+      Fixed version  : not fixed 
+    
+
+
+299 vulnerabilities found in 53 packages
+  CRITICAL     2   
+  HIGH         29  
+  MEDIUM       29  
+  LOW          223 
+  UNSPECIFIED  16  
+
+
+What's next:
+    View base image update recommendations → docker scout recommendations python:3.11
+

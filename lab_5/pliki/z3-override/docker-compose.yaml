@@ -1,0 +1,8 @@
+services:
+  app:
+    image: python:3.11-slim
+    command: python /app/app.py
+    volumes:
+      - ./app.py:/app/app.py:ro
+    environment:
+      - ENVIRONMENT=production

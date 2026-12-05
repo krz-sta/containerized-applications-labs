@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Architektura - Książka kucharska</title>
+<style>
+body { font-family: -apple-system, Arial, sans-serif; margin: 24px 40px; }
+.mermaid svg { width: 100%; max-width: 1500px; height: auto; }
+.note { color: #555; font-size: 15px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+</head>
+<body>
+<h2>Książka kucharska - architektura (Docker Compose) - Krzysztof Stasiak (25940)</h2>
+<pre class="mermaid">
+flowchart LR
+    U[Przeglądarka] -->|"localhost:8089"| N
+    subgraph frontend [sieć frontend]
+        N["nginx<br/>nginx:1.27-alpine<br/>strona + reverse proxy"]
+    end
+    subgraph backend [sieć backend - internal]
+        B["backend<br/>Node.js 22 + Express<br/>(własny Dockerfile)"]
+        D[("db<br/>postgres:16-alpine<br/>wolumen db-data")]
+        C[("cache<br/>redis:7-alpine")]
+    end
+    N -->|"/api/, /health"| B
+    B --> D
+    B --> C
+    A["adminer<br/>profil debug<br/>localhost:8080"] -.-> D
+    P["prometheus<br/>profil monitoring<br/>localhost:9090"] -.->|"/metrics"| B
+    G["grafana<br/>profil monitoring<br/>localhost:3000"] -.-> P
+</pre>
+<p class="note">Sieci: <b>frontend</b> (nginx, backend), <b>backend</b> - internal (backend, db, cache, adminer, prometheus), <b>admin</b> (adminer), <b>monitoring</b> (prometheus, grafana).<br>
+Wolumeny: db-data (PostgreSQL), prometheus-data, grafana-data; konfiguracja nginx, frontend i init.sql montowane tylko do odczytu.<br>
+Porty hosta: 8089 (aplikacja), 8080 (Adminer, profil debug), 9090 i 3000 (Prometheus i Grafana, profil monitoring).<br>
+Zmienne (.env): DB_NAME, DB_USER, DB_PASSWORD, APP_PORT, ADMINER_PORT, PROMETHEUS_PORT, GRAFANA_PORT, GRAFANA_ADMIN_PASSWORD.</p>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'default' });</script>
+</body>
+</html>

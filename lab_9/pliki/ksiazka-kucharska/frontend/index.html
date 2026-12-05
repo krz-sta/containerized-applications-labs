@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Książka kucharska</title>
+  <style>
+    body { font-family: -apple-system, Arial, sans-serif; max-width: 860px; margin: 0 auto; padding: 20px; background: #fbf8f3; color: #2b2b2b; }
+    h1 { color: #8a4b1f; margin-bottom: 4px; }
+    .sub { color: #777; margin-top: 0; }
+    .card { background: #fff; border: 1px solid #e6dccf; border-radius: 8px; padding: 14px 18px; margin: 12px 0; }
+    form { display: grid; gap: 8px; }
+    input, textarea { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font: inherit; }
+    button { background: #8a4b1f; color: #fff; border: 0; border-radius: 4px; padding: 9px 16px; cursor: pointer; font: inherit; }
+    .row { display: flex; gap: 8px; }
+    .row input { flex: 1; }
+    .tag { display: inline-block; background: #f1e4d3; border-radius: 10px; padding: 2px 9px; margin: 2px; font-size: 0.85em; }
+    .meta { color: #888; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <h1>Książka kucharska</h1>
+  <p class="sub">Przepisy zapisywane w PostgreSQL, lista podawana z cache Redis.</p>
+
+  <div class="card">
+    <h3>Szukaj po składniku</h3>
+    <div class="row">
+      <input id="ingredient" placeholder="np. jajka">
+      <button id="searchBtn">Szukaj</button>
+      <button id="allBtn">Wszystkie</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Nowy przepis</h3>
+    <form id="recipeForm">
+      <input id="title" placeholder="Nazwa przepisu" required>
+      <input id="ingredients" placeholder="Składniki, oddzielone przecinkami" required>
+      <textarea id="instructions" rows="3" placeholder="Sposób przygotowania" required></textarea>
+      <button type="submit">Dodaj przepis</button>
+    </form>
+  </div>
+
+  <p class="meta" id="info"></p>
+  <div id="recipes"></div>
+
+  <p class="meta">Laboratorium 9 - Krzysztof Stasiak (25940)</p>
+
+  <script>
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    function render(data, label) {
+      document.getElementById('info').textContent = `${label}: ${data.count} | źródło: ${data.source}`;
+      document.getElementById('recipes').innerHTML = data.recipes.map((r) => `
+        <div class="card">
+          <h3>${esc(r.title)}</h3>
+          <div>${r.ingredients.map((i) => `<span class="tag">${esc(i)}</span>`).join('')}</div>
+          <p>${esc(r.instructions)}</p>
+          <div class="meta">#${r.id} | dodano ${esc(r.created_at.slice(0, 16))}</div>
+        </div>`).join('');
+    }
+
+    async function loadAll() {
+      const res = await fetch('/api/recipes');
+      render(await res.json(), 'Przepisy');
+    }
+
+    async function search() {
+      const q = document.getElementById('ingredient').value.trim();
+      if (!q) return loadAll();
+      const res = await fetch('/api/recipes/search?ingredient=' + encodeURIComponent(q));
+      render(await res.json(), `Wyniki dla "${q}"`);
+    }
+
+    document.getElementById('searchBtn').onclick = search;
+    document.getElementById('allBtn').onclick = () => { document.getElementById('ingredient').value = ''; loadAll(); };
+    document.getElementById('recipeForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const body = {
+        title: document.getElementById('title').value,
+        ingredients: document.getElementById('ingredients').value,
+        instructions: document.getElementById('instructions').value,
+      };
+      const res = await fetch('/api/recipes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      if (!res.ok) { alert((await res.json()).errors.join('\n')); return; }
+      e.target.reset();
+      loadAll();
+    };
+    loadAll();
+  </script>
+</body>
+</html>

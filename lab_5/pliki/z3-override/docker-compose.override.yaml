@@ -1,0 +1,6 @@
+services:
+  app:
+    environment:
+      - ENVIRONMENT=development
+      - DEBUG=true
+    command: python -c "import os; print('ENV=', os.getenv('ENVIRONMENT'), 'DEBUG=', os.getenv('DEBUG'))"

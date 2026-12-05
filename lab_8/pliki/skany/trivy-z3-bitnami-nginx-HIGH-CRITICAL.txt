@@ -1,0 +1,107 @@
+krzysztof@25940 lista-zakupow % docker run --rm aquasec/trivy image --severity HIGH,CRITICAL bitnami/nginx:latest
+2026-12-04T17:24:49Z	INFO	[vulndb] Need to update DB
+2026-12-04T17:24:49Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-04T17:24:49Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2.53 MiB / 142.90 MiB [->____________________________________________________________] 1.77% ? p/s ?9.48 MiB / 142.90 MiB [---->_________________________________________________________] 6.64% ? p/s ?16.06 MiB / 142.90 MiB [------>_____________________________________________________] 11.24% ? p/s ?22.54 MiB / 142.90 MiB [------->_______________________________________] 15.77% 33.29 MiB p/s ETA 3s28.71 MiB / 142.90 MiB [--------->_____________________________________] 20.09% 33.29 MiB p/s ETA 3s35.49 MiB / 142.90 MiB [----------->___________________________________] 24.83% 33.29 MiB p/s ETA 3s42.32 MiB / 142.90 MiB [------------->_________________________________] 29.62% 33.28 MiB p/s ETA 3s49.13 MiB / 142.90 MiB [---------------->______________________________] 34.38% 33.28 MiB p/s ETA 2s55.89 MiB / 142.90 MiB [------------------>____________________________] 39.11% 33.28 MiB p/s ETA 2s62.66 MiB / 142.90 MiB [-------------------->__________________________] 43.85% 33.32 MiB p/s ETA 2s69.50 MiB / 142.90 MiB [---------------------->________________________] 48.63% 33.32 MiB p/s ETA 2s76.31 MiB / 142.90 MiB [------------------------->_____________________] 53.40% 33.32 MiB p/s ETA 1s83.09 MiB / 142.90 MiB [--------------------------->___________________] 58.15% 33.36 MiB p/s ETA 1s89.87 MiB / 142.90 MiB [----------------------------->_________________] 62.89% 33.36 MiB p/s ETA 1s96.55 MiB / 142.90 MiB [------------------------------->_______________] 67.57% 33.36 MiB p/s ETA 1s103.29 MiB / 142.90 MiB [--------------------------------->____________] 72.28% 33.38 MiB p/s ETA 1s109.97 MiB / 142.90 MiB [----------------------------------->__________] 76.96% 33.38 MiB p/s ETA 0s116.60 MiB / 142.90 MiB [------------------------------------->________] 81.60% 33.38 MiB p/s ETA 0s123.34 MiB / 142.90 MiB [--------------------------------------->______] 86.32% 33.39 MiB p/s ETA 0s130.06 MiB / 142.90 MiB [----------------------------------------->____] 91.02% 33.39 MiB p/s ETA 0s136.68 MiB / 142.90 MiB [------------------------------------------->__] 95.65% 33.39 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 33.33 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 33.33 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 33.33 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 31.18 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 31.18 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 31.18 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 29.17 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 29.17 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 29.17 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 27.29 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-------------------------------------------->] 100.00% 27.29 MiB p/s ETA 0s142.90 MiB / 142.90 MiB [-----------------------------------------------] 100.00% 22.97 MiB p/s 6.4s2026-12-04T17:24:55Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-04T17:24:55Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-04T17:24:55Z	INFO	[secret] Secret scanning is enabled
+2026-12-04T17:24:55Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2026-12-04T17:24:55Z	INFO	[secret] Please see https://trivy.dev/docs/v0.77/guide/scanner/secret#recommendation for faster secret detection
+2026-12-04T17:24:59Z	INFO	Detected OS	family="photon" version="5.0"
+2026-12-04T17:24:59Z	INFO	[photon] Detecting vulnerabilities...	os_version="5.0" pkg_num=79
+2026-12-04T17:24:59Z	INFO	Number of language-specific files	num=4
+2026-12-04T17:24:59Z	INFO	[bitnami] Detecting vulnerabilities...
+2026-12-04T17:24:59Z	INFO	[gobinary] Detecting vulnerabilities...
+
+Report Summary
+
+┌───────────────────────────────────────────────┬──────────┬─────────────────┬─────────┐
+│                    Target                     │   Type   │ Vulnerabilities │ Secrets │
+├───────────────────────────────────────────────┼──────────┼─────────────────┼─────────┤
+│ bitnami/nginx:latest (photon 5.0)             │  photon  │       16        │    -    │
+├───────────────────────────────────────────────┼──────────┼─────────────────┼─────────┤
+│ opt/bitnami/common                            │ bitnami  │        0        │    -    │
+├───────────────────────────────────────────────┼──────────┼─────────────────┼─────────┤
+│ opt/bitnami/common/.spdx-render-template.spdx │ gobinary │        0        │    -    │
+├───────────────────────────────────────────────┼──────────┼─────────────────┼─────────┤
+│ opt/bitnami/common/bin/render-template        │ gobinary │        0        │    -    │
+├───────────────────────────────────────────────┼──────────┼─────────────────┼─────────┤
+│ opt/bitnami/nginx                             │ bitnami  │        0        │    -    │
+└───────────────────────────────────────────────┴──────────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+bitnami/nginx:latest (photon 5.0)
+=================================
+Total: 16 (HIGH: 16, CRITICAL: 0)
+
+┌──────────────┬─────────────────┬──────────┬────────┬───────────────────┬────────────────┬──────────────────────────────────────────────────────────────┐
+│   Library    │  Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version  │                            Title                             │
+├──────────────┼─────────────────┼──────────┼────────┼───────────────────┼────────────────┼──────────────────────────────────────────────────────────────┤
+│ openssl      │ CVE-2026-107493 │ HIGH     │ fixed  │ 3.5.9-3.ph5       │ 3.5.10-0.4.ph5 │ openssl: openssl: Denial of Service via malformed PEM data   │
+│              │                 │          │        │                   │                │ in PEM_X509_INFO_read_bio_ex                                 │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107493                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-107494 │          │        │                   │                │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│              │                 │          │        │                   │                │ queueing                                                     │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-107496 │          │        │                   │                │ openssl: openssl: Denial of Service via crafted EC           │
+│              │                 │          │        │                   │                │ certificate in CMS encryption...                             │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107496                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-121482 │          │        │                   │                │ openssl: openssl: Denial of Service via crafted CMS or       │
+│              │                 │          │        │                   │                │ PKCS#7 SignedData message...                                 │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-121482                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-124709 │          │        │                   │                │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│              │                 │          │        │                   │                │ stream handling...                                           │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-84786  │          │        │                   │                │ openssl: OpenSSL: Denial of Service via NULL pointer         │
+│              │                 │          │        │                   │                │ dereference during DANE TLSA...                              │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-84786                   │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-88823  │          │        │                   │                │ openssl: OpenSSL: Message authentication bypass via          │
+│              │                 │          │        │                   │                │ zero-length AAD update                                       │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-88823                   │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-95692  │          │        │                   │                │ openssl: OpenSSL: Denial of Service via out-of-bounds read   │
+│              │                 │          │        │                   │                │ in AES-GCM-SIV                                               │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-95692                   │
+├──────────────┼─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│ openssl-libs │ CVE-2026-107493 │          │        │                   │                │ openssl: openssl: Denial of Service via malformed PEM data   │
+│              │                 │          │        │                   │                │ in PEM_X509_INFO_read_bio_ex                                 │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107493                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-107494 │          │        │                   │                │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│              │                 │          │        │                   │                │ queueing                                                     │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-107496 │          │        │                   │                │ openssl: openssl: Denial of Service via crafted EC           │
+│              │                 │          │        │                   │                │ certificate in CMS encryption...                             │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-107496                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-121482 │          │        │                   │                │ openssl: openssl: Denial of Service via crafted CMS or       │
+│              │                 │          │        │                   │                │ PKCS#7 SignedData message...                                 │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-121482                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-124709 │          │        │                   │                │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│              │                 │          │        │                   │                │ stream handling...                                           │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-84786  │          │        │                   │                │ openssl: OpenSSL: Denial of Service via NULL pointer         │
+│              │                 │          │        │                   │                │ dereference during DANE TLSA...                              │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-84786                   │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-88823  │          │        │                   │                │ openssl: OpenSSL: Message authentication bypass via          │
+│              │                 │          │        │                   │                │ zero-length AAD update                                       │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-88823                   │
+│              ├─────────────────┤          │        │                   │                ├──────────────────────────────────────────────────────────────┤
+│              │ CVE-2026-95692  │          │        │                   │                │ openssl: OpenSSL: Denial of Service via out-of-bounds read   │
+│              │                 │          │        │                   │                │ in AES-GCM-SIV                                               │
+│              │                 │          │        │                   │                │ https://avd.aquasec.com/nvd/cve-2026-95692                   │
+└──────────────┴─────────────────┴──────────┴────────┴───────────────────┴────────────────┴──────────────────────────────────────────────────────────────┘
+krzysztof@25940 lista-zakupow % rm ~/lista-zakupow-lab8.tar

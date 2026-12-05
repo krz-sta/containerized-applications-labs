@@ -1,0 +1,143 @@
+krzysztof@25940 docker-lab08 % docker run --rm aquasec/trivy image python:3.11-alpine
+2026-11-09T09:47:56Z	INFO	[vulndb] Need to update DB
+2026-11-09T09:47:56Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-11-09T09:47:56Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2.88 MiB / 131.09 MiB [->____________________________________________________________] 2.19% ? p/s ?9.76 MiB / 131.09 MiB [---->_________________________________________________________] 7.44% ? p/s ?16.72 MiB / 131.09 MiB [------->____________________________________________________] 12.75% ? p/s ?23.35 MiB / 131.09 MiB [-------->______________________________________] 17.81% 34.20 MiB p/s ETA 3s30.20 MiB / 131.09 MiB [---------->____________________________________] 23.04% 34.20 MiB p/s ETA 2s37.12 MiB / 131.09 MiB [------------->_________________________________] 28.31% 34.20 MiB p/s ETA 2s44.02 MiB / 131.09 MiB [--------------->_______________________________] 33.58% 34.21 MiB p/s ETA 2s50.25 MiB / 131.09 MiB [------------------>____________________________] 38.33% 34.21 MiB p/s ETA 2s57.69 MiB / 131.09 MiB [-------------------->__________________________] 44.00% 34.21 MiB p/s ETA 2s64.54 MiB / 131.09 MiB [----------------------->_______________________] 49.23% 34.21 MiB p/s ETA 1s71.19 MiB / 131.09 MiB [------------------------->_____________________] 54.30% 34.21 MiB p/s ETA 1s77.76 MiB / 131.09 MiB [--------------------------->___________________] 59.32% 34.21 MiB p/s ETA 1s84.42 MiB / 131.09 MiB [------------------------------>________________] 64.40% 34.14 MiB p/s ETA 1s91.11 MiB / 131.09 MiB [-------------------------------->______________] 69.50% 34.14 MiB p/s ETA 1s97.87 MiB / 131.09 MiB [----------------------------------->___________] 74.66% 34.14 MiB p/s ETA 0s104.89 MiB / 131.09 MiB [------------------------------------>_________] 80.01% 34.14 MiB p/s ETA 0s111.91 MiB / 131.09 MiB [--------------------------------------->______] 85.36% 34.14 MiB p/s ETA 0s118.94 MiB / 131.09 MiB [----------------------------------------->____] 90.73% 34.14 MiB p/s ETA 0s125.74 MiB / 131.09 MiB [-------------------------------------------->_] 95.92% 34.18 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 34.18 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 34.18 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 32.55 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 32.55 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 32.55 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 30.45 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 30.45 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 30.45 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 28.48 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 28.48 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 28.48 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 26.65 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 26.65 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 26.65 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 24.93 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 24.93 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-------------------------------------------->] 100.00% 24.93 MiB p/s ETA 0s131.09 MiB / 131.09 MiB [-----------------------------------------------] 100.00% 18.73 MiB p/s 7.2s2026-11-09T09:48:04Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-11-09T09:48:04Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-11-09T09:48:04Z	INFO	[secret] Secret scanning is enabled
+2026-11-09T09:48:04Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2026-11-09T09:48:04Z	INFO	[secret] Please see https://trivy.dev/docs/v0.76/guide/scanner/secret#recommendation for faster secret detection
+2026-11-09T09:48:06Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+2026-11-09T09:48:06Z	INFO	Detected OS	family="alpine" version="3.24.4"
+2026-11-09T09:48:06Z	INFO	[alpine] Detecting vulnerabilities...	os_version="3.24" repository="3.24" pkg_num=38
+2026-11-09T09:48:06Z	INFO	Number of language-specific files	num=1
+2026-11-09T09:48:06Z	INFO	[python-pkg] Detecting vulnerabilities...
+2026-11-09T09:48:06Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.
+2026-11-09T09:48:06Z	INFO	Table result includes only package filenames. Use '--format json' option to get the full path to the package file.
+
+Report Summary
+
+┌──────────────────────────────────────────────────────────────────────────────────┬────────────┬─────────────────┬─────────┐
+│                                      Target                                      │    Type    │ Vulnerabilities │ Secrets │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ python:3.11-alpine (alpine 3.24.4)                                               │   alpine   │        1        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/packaging-26.3.dist-info/METADATA         │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/pip-24.0.dist-info/METADATA               │ python-pkg │        6        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools-79.0.1.dist-info/METADATA      │ python-pkg │        2        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/autocommand-2.2.2.dis- │ python-pkg │        0        │    -    │
+│ t-info/METADATA                                                                  │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/backports.tarfile-1.2- │ python-pkg │        0        │    -    │
+│ .0.dist-info/METADATA                                                            │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/importlib_metadata-8.- │ python-pkg │        0        │    -    │
+│ 0.0.dist-info/METADATA                                                           │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/inflect-7.3.1.dist-in- │ python-pkg │        0        │    -    │
+│ fo/METADATA                                                                      │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.collections-5.- │ python-pkg │        0        │    -    │
+│ 1.0.dist-info/METADATA                                                           │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.context-5.3.0.- │ python-pkg │        1        │    -    │
+│ dist-info/METADATA                                                               │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.functools-4.0.- │ python-pkg │        0        │    -    │
+│ 1.dist-info/METADATA                                                             │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.text-3.12.1.di- │ python-pkg │        0        │    -    │
+│ st-info/METADATA                                                                 │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/more_itertools-10.3.0- │ python-pkg │        0        │    -    │
+│ .dist-info/METADATA                                                              │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/packaging-24.2.dist-i- │ python-pkg │        0        │    -    │
+│ nfo/METADATA                                                                     │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/platformdirs-4.2.2.di- │ python-pkg │        0        │    -    │
+│ st-info/METADATA                                                                 │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/tomli-2.0.1.dist-info- │ python-pkg │        0        │    -    │
+│ /METADATA                                                                        │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/typeguard-4.3.0.dist-- │ python-pkg │        0        │    -    │
+│ info/METADATA                                                                    │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/typing_extensions-4.1- │ python-pkg │        0        │    -    │
+│ 2.2.dist-info/METADATA                                                           │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/wheel-0.45.1.dist-inf- │ python-pkg │        1        │    -    │
+│ o/METADATA                                                                       │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/zipp-3.19.2.dist-info- │ python-pkg │        0        │    -    │
+│ /METADATA                                                                        │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/wheel-0.46.3.dist-info/METADATA           │ python-pkg │        0        │    -    │
+└──────────────────────────────────────────────────────────────────────────────────┴────────────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+python:3.11-alpine (alpine 3.24.4)
+==================================
+Total: 1 (UNKNOWN: 0, LOW: 0, MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬───────────────┬──────────┬────────┬───────────────────┬───────────────┬───────────────────────────────────────────────────────────┐
+│ Library │ Vulnerability │ Severity │ Status │ Installed Version │ Fixed Version │                           Title                           │
+├─────────┼───────────────┼──────────┼────────┼───────────────────┼───────────────┼───────────────────────────────────────────────────────────┤
+│ zlib    │ CVE-2026-4738 │ MEDIUM   │ fixed  │ 1.3.2-r1          │ 1.4-r0        │ Improper Restriction of Operations within the Bounds of a │
+│         │               │          │        │                   │               │ Memory Buffe ......                                       │
+│         │               │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-4738                 │
+└─────────┴───────────────┴──────────┴────────┴───────────────────┴───────────────┴───────────────────────────────────────────────────────────┘
+
+Python (python-pkg)
+===================
+Total: 10 (UNKNOWN: 0, LOW: 2, MEDIUM: 6, HIGH: 2, CRITICAL: 0)
+
+┌───────────────────────────┬─────────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+│          Library          │    Vulnerability    │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+├───────────────────────────┼─────────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ jaraco.context (METADATA) │ CVE-2026-23949      │ HIGH     │ fixed  │ 5.3.0             │ 6.1.0         │ jaraco.context: jaraco.context: Path traversal via malicious │
+│                           │                     │          │        │                   │               │ tar archives                                                 │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-23949                   │
+├───────────────────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ pip (METADATA)            │ CVE-2025-8869       │ MEDIUM   │        │ 24.0              │ 25.3          │ pip: pip missing checks on symbolic link extraction          │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2025-8869                    │
+│                           ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                           │ CVE-2026-13346      │          │        │                   │ 26.2.0        │ pip: pip: Arbitrary file installation via malicious package  │
+│                           │                     │          │        │                   │               │ indexes                                                      │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-13346                   │
+│                           ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                           │ CVE-2026-3219       │          │        │                   │ 26.1          │ pip: pip: Incorrect file installation due to improper        │
+│                           │                     │          │        │                   │               │ archive handling                                             │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-3219                    │
+│                           ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                           │ CVE-2026-6357       │          │        │                   │               │ pip: pip: Arbitrary code execution or information disclosure │
+│                           │                     │          │        │                   │               │ via malicious wheel package...                               │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-6357                    │
+│                           ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                           │ CVE-2026-8643       │          │        │                   │ 26.1.2        │ python-pip: Path traversal via malicious entry point name in │
+│                           │                     │          │        │                   │               │ pip wheel installation...                                    │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-8643                    │
+│                           ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                           │ CVE-2026-1703       │ LOW      │        │                   │ 26.0          │ pip: pip: Information disclosure via path traversal when     │
+│                           │                     │          │        │                   │               │ installing crafted wheel archives...                         │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-1703                    │
+├───────────────────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ setuptools (METADATA)     │ CVE-2026-59890      │ MEDIUM   │        │ 79.0.1            │ 83.0.0        │ setuptools: setuptools: MANIFEST.in exclusion bypass in      │
+│                           │                     │          │        │                   │               │ sdist via Unicode normalization collision (NFC/NFD)...       │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-59890                   │
+│                           ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                           │ GHSA-xmj3-9gf7-h52w │ LOW      │        │                   │ 84.1.0        │ setuptools: Windows path escape via namespace_packages.txt   │
+│                           │                     │          │        │                   │               │ during legacy wheel installation Description...              │
+│                           │                     │          │        │                   │               │ https://github.com/advisories/GHSA-xmj3-9gf7-h52w            │
+├───────────────────────────┼─────────────────────┼──────────┤        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ wheel (METADATA)          │ CVE-2026-24049      │ HIGH     │        │ 0.45.1            │ 0.46.2        │ wheel: wheel: Privilege Escalation or Arbitrary Code         │
+│                           │                     │          │        │                   │               │ Execution via malicious wheel file...                        │
+│                           │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-24049                   │
+└───────────────────────────┴─────────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘

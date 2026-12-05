@@ -1,0 +1,8 @@
+services:
+  app:
+    volumes:
+      - ./app.py:/app/app.py
+    environment:
+      - ENVIRONMENT=development
+      - DEBUG=true
+    restart: "no"

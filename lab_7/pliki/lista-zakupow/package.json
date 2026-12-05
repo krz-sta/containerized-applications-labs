@@ -1,0 +1,13 @@
+{
+  "name": "lista-zakupow",
+  "version": "1.0.0",
+  "description": "Proste API listy zakupów",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}

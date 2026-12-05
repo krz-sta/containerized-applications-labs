@@ -1,0 +1,6 @@
+services:
+  api:
+    build: .
+    image: lista-zakupow:v1
+    ports:
+      - "8090:3000"

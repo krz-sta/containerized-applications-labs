@@ -1,0 +1,8 @@
+FROM python:latest
+RUN apt-get update
+RUN apt-get install -y curl
+RUN apt-get install -y wget
+COPY . .
+RUN pip install -r requirements.txt
+RUN cd /app && ls
+CMD python app.py
